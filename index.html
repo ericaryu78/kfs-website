@@ -239,16 +239,15 @@ footer{background:var(--navy);color:#a9b6cc}
 .certs{background:var(--bg)}
 .cert{box-shadow:0 10px 30px -18px #0a1f4433}
 
-/* director: photo with signature */
+/* director: cutout photo with name layered at bottom */
 .director .dtop{display:block;margin-top:40px;max-width:60rem;margin-inline:auto}
-.dsign{display:flex;align-items:flex-end;justify-content:flex-end;gap:28px;margin-top:36px;padding-top:28px;border-top:1px solid var(--line)}
-.dsign-txt{display:flex;flex-direction:column;align-items:flex-end;gap:4px;padding-bottom:12px}
-.dsign-txt span{color:var(--mute);font-size:.95rem}
-.dsign-txt b{font-size:1.6rem;letter-spacing:.15em;color:light-dark(var(--navy),#fff)}
-.dsign-txt small{font-size:.85rem;color:var(--gold-d,#9a7a2c);font-weight:600}
-.dsign .dpic{width:min(220px,42vw);flex:none;border-radius:20px;border-bottom:4px solid var(--gold)}
-.dsign .dpic img{padding-top:10px}
-@media(max-width:40em){.dsign{gap:16px}}
+.dsign{position:relative;width:min(300px,78vw);margin:40px 0 0 auto;padding:0;background:none;border:0}
+.dsign img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(#000 74%,transparent 100%);mask-image:linear-gradient(#000 74%,transparent 100%)}
+.dsign figcaption{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:40px 12px 4px;background:linear-gradient(transparent,light-dark(#ffffffe6,#06142ee6) 55%);text-align:center}
+.dsign figcaption span{color:var(--mute);font-size:.9rem}
+.dsign figcaption b{font-size:1.7rem;letter-spacing:.18em;color:light-dark(var(--navy),#fff);padding-bottom:4px;border-bottom:2px solid var(--gold)}
+.dsign figcaption small{margin-top:6px;font-size:.85rem;color:light-dark(#9a7a2c,var(--gold));font-weight:600}
+@media(max-width:40em){.dsign{margin-inline:auto}}
 </style>
 </head>
 <body>
@@ -370,10 +369,10 @@ footer{background:var(--navy);color:#a9b6cc}
       <div class="greet">
         <p class="glead">대한민국 최고의 법과학서비스를 경험해보세요!</p>
         <p>쉬지 않는 연구를 통한 최적의 감정기법 기술력과 다양한 레퍼런스로 최상의 가치와 고객 맞춤형 원스탑 서비스를 제공하는 법과학서비스 전문기업 주식회사 법과학융합연구센터입니다.</p><p>KFS는 30년 이상의 국과수 및 사법기관 출신을 비롯한 각 분야별 법과학 전문가들과 범죄수사 및 수사학을 전공한 수사전문가가 하나되어 고객 의뢰목적에 따른 고객맞춤형 법과학서비스를 제공합니다.</p><p>최근 세계 법과학시장의 발전과 연구가 활발해지면서 민간 법과학 시장의 패러다임에도 많은 변화가 요구되고 있으며, 이에 (주)법과학융합연구센터는 민간 법과학시장에서 최적의 과학적인 법과학 최신기법들을 적용한 보다 신뢰롭고 객관적인 법과학감정 레퍼런스를 보유하고 있습니다.</p><p>법과학서비스는 의뢰기관(의뢰인)의 목적에 따라 행위자의 증명, 행위 증명, 사인규명, 원인 조사를 목표로 하고 있으며, 법적 효력으로 인정받을 수 있는 공신력 있는 ‘법과학감정서’ 발급이 가능합니다.</p><p>KFS는 국내 민간융합법과학전문기업의 첫 번째 펭귄으로서, 급변하는 시대의 변화에 맞춰 창조적인 마인드로 끊임없는 연구에 매진하여 국내 최고 수준의 법과학서비스를 제공할 것을 약속드립니다.</p>
-        <div class="dsign">
-          <div class="dsign-txt"><span>법과학융합연구센터장</span><b>류 창 형</b><small>센터장 · 기업부설연구소장</small></div>
-          <figure class="dpic"><img src="img/director.webp" alt="류창형 센터장" width="722" height="784" loading="lazy"></figure>
-        </div>
+        <figure class="dsign">
+          <img src="img/director.webp" alt="류창형 센터장" width="722" height="784" loading="lazy">
+          <figcaption><span>법과학융합연구센터장</span><b>류 창 형</b><small>센터장 · 기업부설연구소장</small></figcaption>
+        </figure>
       </div>
     </div>
     <div class="dcols">
