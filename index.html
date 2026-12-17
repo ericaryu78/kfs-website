@@ -183,6 +183,21 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 .greet .sign b{color:var(--ink);font-size:1.15rem;margin-left:8px;letter-spacing:.1em}
 .dcols{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:72px;padding-top:8px;border-top:1px solid var(--line)}
 @media(max-width:56.25em){.director .dtop,.dcols{grid-template-columns:1fr;gap:36px}.dpic{max-width:340px}}
+
+.fgrid5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
+.fcard{background:#ffffff0d;border:1px solid #ffffff22;border-radius:18px;padding:32px 30px;display:flex;flex-direction:column}
+@media(max-width:62.5em){.fgrid5{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:40em){.fgrid5{grid-template-columns:1fr}}
+.fnum{font-size:3.4rem;font-weight:800;line-height:1;color:var(--gold)}
+.fcard h3{font-size:1.45rem;margin:18px 0 6px;color:#fff}
+.fcard .fsub{color:var(--gold);font-weight:700;margin:0 0 10px}
+.fcard p{margin:0;color:#c3cfe4;font-size:.97rem;line-height:1.8}
+.fcard ul{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid #ffffff22}
+.fcard li{padding:12px 0;border-bottom:1px solid #ffffff22;color:#fff;font-weight:600}
+.fcard .fnote{margin-top:auto;padding-top:16px;font-size:.87rem;color:#c9a24acc}
+.kid{margin:18px 0 0;color:#dbe6fa;font-size:.95rem}.kid b{color:#FEE500;margin-left:6px}
+.fcta{background:linear-gradient(160deg,var(--blue),#123c8c);border:0;text-decoration:none;justify-content:center;gap:14px}
+.fcta h3{margin:0}.fcta p{color:#dbe6fa}.fcta .btn{align-self:flex-start;margin-top:10px}
+@media(max-width:62.5em){.fcta{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -352,8 +367,8 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 <section class="fields" id="fields">
   <div class="wrap">
     <h2>감정 분야</h2>
-    <p class="lead">사건마다 증거물의 상태와 쟁점이 다르므로, 분석 가능 여부와 방법은 예비 검토와 상담을 거쳐 안내해 드립니다.</p>
-    <div class="fgrid" id="fgrid"><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg><h3>문서·필적·인영</h3><p>토너·잉크·인주 성분 비교, 위조 여부 검토, 대조자료를 활용한 문서 작성시기의 상대적 추정</p><details><summary>의뢰 유형 예시</summary><ul><li>과거 날짜가 적힌 문서가 최근에 만들어졌는지 작성시기 분석</li><li>한 문서에 쓰인 필기구 잉크가 같은지 동일성 분석</li><li>계약서와 특약사항에 찍힌 인주의 동일성 분석</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"></path><circle cx="10" cy="16" r="1"></circle><circle cx="14" cy="18" r="1"></circle></svg><h3>이화학·미세증거</h3><p>섬유, 페인트, 고분자, 화장품, 토양 등 접촉으로 옮겨진 미세증거의 성분 비교</p><details><summary>의뢰 유형 예시</summary><ul><li>파손된 구조물의 시공 당시 콘크리트 배합비율 분석</li><li>옷에 묻은 흙과 현장 토양의 동일성 분석</li><li>악취 분쟁에서 휘발성 물질 성분 분석</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="3" transform="rotate(-45 12 12)"></rect><path d="M9.5 9.5l5 5"></path></svg><h3>유해물질·모발 약물</h3><p>음식·음료, 의류 등의 약물·유해성분 검토와 모발 약물 분석, 화재 관련 인화성 물질 분석</p><details><summary>의뢰 유형 예시</summary><ul><li>선물받은 술이나 음료에서 약물 검출 여부 분석</li><li>해외 직구 다이어트약의 향정신성 성분 검출 여부</li><li>누수로 스며든 액체의 유해물질 분석</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3c0 6 10 6 10 12s-10 3-10 6M17 3c0 6-10 6-10 12M17 21c0-3-2-4.5-4-5.3"></path><path d="M8 7h8M8 17h8"></path></svg><h3>DNA</h3><p>의류·생활용품·문서 등에 남은 생물학적 흔적 검토와 DNA형 비교</p><details><summary>의뢰 유형 예시</summary><ul><li>문서에 찍힌 지장에서 DNA 분석</li><li>의류·생활용품에 남은 미량 DNA형 분석</li><li>재검증을 위한 DNA 분석</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10a6 6 0 0 1 12 0c0 4-1 7-2.5 9M9 21c-1-2-1.5-5-1.5-8a4.5 4.5 0 0 1 9 0M12 13c0 3-.5 6-1.5 8"></path></svg><h3>지문</h3><p>다양한 표면의 잠재지문 현출과 대조지문 비교, 전사·복사에 의한 위변조 검토</p><details><summary>의뢰 유형 예시</summary><ul><li>서류에 찍힌 지장이 누구의 것인지 1:1 대조</li><li>소송 서류를 누가 만졌는지 잠재지문 현출</li><li>CCTV가 없는 장소의 현장 존재 증명</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4M8 9l2 2-2 2M13 13h3"></path></svg><h3>디지털</h3><p>모바일·PC 등 디지털 기기의 데이터 획득, 삭제 데이터 복구와 분석 보고서 제공</p><details><summary>의뢰 유형 예시</summary><ul><li>모바일·PC의 삭제된 데이터와 메일 복구</li><li>악성 앱 설치 이력과 활동 내역 분석</li><li>특정 날짜의 위치 등 모바일 활동 분석</li></ul></details></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5z"></path><circle cx="8" cy="17" r="2"></circle><circle cx="16" cy="17" r="2"></circle><path d="M5 12h14"></path></svg><h3>교통사고</h3><p>기록 검토와 현장검증, 재현실험을 바탕으로 한 사고 상황과 회피가능성 검토</p></div><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 11h.01M15 11h.01"></path></svg><h3>건축·콘크리트</h3><p>건축물과 콘크리트 관련 분쟁에서 재료와 상태에 대한 과학적 검토</p></div></div>
+    <p class="lead">어느 분야인지 몰라도 괜찮습니다. 자료를 알려 주시면 맞는 분야를 안내드립니다.</p>
+    <div class="fgrid5"><article class="fcard"><span class="fnum">1</span><h3>문서감정</h3><p class="fsub">필적·도장·작성 시기를 살펴봅니다</p><p>다툼이 있는 문서의 필적과 도장, 작성 시기를 과학적으로 분석합니다.</p><ul><li>필적 · 인영(도장) 감정</li><li>작성 시기 · 선후 관계</li><li>잉크·용지 · 문서 위 잠재지문</li></ul><p class="fnote">감정이 가능한지는 자료를 먼저 검토한 뒤 안내드립니다.</p></article><article class="fcard"><span class="fnum">2</span><h3>유해물질 및 약물분석</h3><p class="fsub">검출 여부와 성분을 분석합니다</p><p>모발·음료·음식 등에서 약물이나 유해물질이 검출되는지 분석합니다.</p><ul><li>모발 마약 정밀분석</li><li>유해물질 분석</li><li>성분 동일성 분석</li></ul><p class="fnote">검사 결과만으로 투약 여부를 단정하지 않으며, 대상자 동의를 원칙으로 합니다.</p></article><article class="fcard"><span class="fnum">3</span><h3>이화학·미세증거분석</h3><p class="fsub">물질의 성분과 조성을 분석합니다</p><p>콘크리트 같은 건설 자재부터 정체를 모르는 물질까지 화학적으로 분석합니다.</p><ul><li>콘크리트 분석 · 배합률 추정</li><li>미지물질 분석</li><li>화학적 성분 · 조성비 분석</li></ul><p class="fnote">개별 사건의 감정 방법은 사전 검토에 따라 달라집니다.</p></article><article class="fcard"><span class="fnum">4</span><h3>교통감정</h3><p class="fsub">사고를 피할 수 있었는지 살펴봅니다</p><p>블랙박스, CCTV 영상, 현장 검증 등을 통해 인지가능성 및 회피가능성 등을 감정합니다.</p><ul><li>블랙박스 영상 · 인지·회피 가능성 분석</li><li>현장검증</li><li>재현실험</li></ul><p class="fnote">어떤 자료가 필요한지는 상담할 때 함께 안내드립니다.</p></article><article class="fcard"><span class="fnum">5</span><h3>기타 감정</h3><p class="fsub">그 밖의 과학적 증거를 분석합니다</p><p>디지털 기기와 DNA·지문 분석부터 사건기록 검토와 전문가 소견까지 지원합니다.</p><ul><li>정밀 디지털포렌식 · DNA 및 체액분석</li><li>잠재지문 현출 및 대조</li><li>사건기록 검토 · 법과학 전문가 소견</li></ul></article><a class="fcard fcta" href="#contact"><h3>어느 분야인지 모르시겠나요?</h3><p>사건 개요와 가지고 계신 자료를 알려 주시면 맞는 감정 분야와 방법을 안내해 드립니다.</p><span class="btn pri">감정 상담 신청 →</span></a></div>
   </div>
 </section>
 
@@ -426,6 +441,7 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
           <a class="btn kakao" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 상담</a>
           <a class="btn sec" href="https://map.naver.com/p/search/%ED%9A%A8%EB%A0%B9%EB%A1%9C53%EA%B8%B8%2067">네이버 지도 열기</a>
         </div>
+        <p class="kid">카카오톡 ID <b>kfs2020</b></p>
         <div class="social">
           <a href="https://blog.naver.com/koreaforensicservice">네이버 블로그</a>
           <a href="https://www.instagram.com/koreaforensicservice/">인스타그램</a>
