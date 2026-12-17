@@ -54,6 +54,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset
 .btn.pri:hover{background:#d9b45c}
 .btn.sec{border:1.5px solid #ffffff66;color:#fff}
 .btn.sec:hover{background:#ffffff14}
+.btn.kakao{background:#FEE500;color:#191600}
+.btn.kakao:hover{background:#ffeb3b}
 
 /* intro band */
 .intro{background:var(--soft)}
@@ -169,8 +171,8 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 @media(max-width:50em){.dcard{position:static;max-width:none;grid-template-columns:1fr 1fr}.dimg2{aspect-ratio:722/784;object-position:40% center}}
 
 .director .dtop{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:64px;align-items:start;margin-top:48px}
-.dpic{margin:0;position:relative;border-radius:24px;overflow:hidden;box-shadow:0 24px 48px -24px #0a1f4466}
-.dpic img{width:100%;height:auto;display:block;aspect-ratio:722/784;object-fit:cover}
+.dpic{margin:0;position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(120% 90% at 50% 30%,light-dark(#ffffff,#1b3a75),light-dark(#dfe8f6,#0c1f40));border:1px solid var(--line)}
+.dpic img{width:100%;height:auto;display:block;aspect-ratio:722/784;object-fit:contain;padding-top:16px}
 .dpic figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 24px 20px;background:linear-gradient(transparent,#06142ee6);color:#fff}
 .dpic figcaption b{display:block;font-size:1.4rem}
 .dpic figcaption span{font-size:.9rem;opacity:.85}
@@ -300,7 +302,7 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
     <h2>센터장 인사말</h2>
     <div class="dtop">
       <figure class="dpic">
-        <img src="img/director.jpg" alt="류창형 센터장" width="722" height="784" loading="lazy">
+        <img src="img/director.webp" alt="류창형 센터장" width="722" height="784" loading="lazy">
         <figcaption><b>류창형</b><span>센터장 · 기업부설연구소장</span></figcaption>
       </figure>
       <div class="greet">
@@ -420,6 +422,8 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
         <p>전화나 이메일로 사건 개요를 알려 주시면 담당자가 감정 가능 여부와 방법, 일정을 상담해 드립니다. 결과나 일정은 사건과 증거물 상태에 따라 달라질 수 있습니다.</p>
         <div class="btns">
           <a class="btn pri" href="mailto:kfs@koreaforensicservice.kr?subject=%5B%EA%B0%90%EC%A0%95%EC%83%81%EB%8B%B4%5D">이메일로 상담 신청</a>
+          <!-- 카카오톡 채널 주소(https://pf.kakao.com/_xxxx/chat) 받으면 href 교체 -->
+          <a class="btn kakao" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 상담</a>
           <a class="btn sec" href="https://map.naver.com/p/search/%ED%9A%A8%EB%A0%B9%EB%A1%9C53%EA%B8%B8%2067">네이버 지도 열기</a>
         </div>
         <div class="social">
@@ -435,7 +439,7 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 
 <footer>
   <div class="wrap">
-    <div><b>주식회사 법과학융합연구센터</b> · 대표 이동원 · 사업자등록번호 787-81-02614<br>서울 서초구 효령로53길 67 홍정빌딩 4층 · 전화 02-566-4177 · 팩스 02-535-4176 · kfs@koreaforensicservice.kr</div>
+    <div><b>주식회사 법과학융합연구센터</b> · 센터장 류창형 · 사업자등록번호 787-81-02614<br>서울 서초구 효령로53길 67 홍정빌딩 4층 · 전화 02-566-4177 · 팩스 02-535-4176 · kfs@koreaforensicservice.kr</div>
     <div>© 2026 Korea Forensic Service. All rights reserved.</div>
   </div>
 </footer>
