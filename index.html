@@ -205,6 +205,39 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 .cb small b{color:#FEE500;margin-left:4px}
 .cmap{margin-top:14px}.cmap .btn{width:100%;justify-content:center}
 @media(max-width:32em){.cbtns{grid-template-columns:1fr}}
+
+/* light theme refresh */
+header{background:light-dark(#fff,#0a1f44);color:light-dark(var(--navy),#fff);border-bottom:3px solid var(--gold);box-shadow:0 2px 12px #0a1f4410}
+nav a:hover,nav a:focus-visible{background:light-dark(#eef3fa,#ffffff1a)}
+.menu{color:inherit}
+@media(max-width:56.25em){nav{background:light-dark(#fff,#0a1f44)}nav a{border-bottom-color:var(--line)}}
+.brand small{opacity:.65}
+.hero{background:light-dark(#f5f8fd,#081733);color:light-dark(var(--navy),#fff)}
+.hero p{color:light-dark(#33415c,#c3cfe4);opacity:1}
+.crumb{opacity:1;color:var(--mute)}
+.hero .btn.sec{border-color:light-dark(var(--navy),#ffffff66);color:light-dark(var(--navy),#fff)}
+.hero .btn.sec:hover{background:light-dark(#0a1f440d,#ffffff14)}
+.fields{background:var(--bg);color:var(--ink)}
+.fields .lead{color:var(--mute)}
+.fcard{background:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px -18px #0a1f4433}
+.fcard h3{color:light-dark(var(--navy),#fff)}
+.fcard .fsub{color:light-dark(#a07d2c,var(--gold))}
+.fcard p{color:var(--mute)}
+.fcard ul{border-top-color:var(--line)}
+.fcard li{color:var(--ink);border-bottom-color:var(--line)}
+.fcard .fnote{color:light-dark(#8a6a1c,#c9a24acc)}
+.fcta{background:var(--navy);box-shadow:none}
+.fcta h3{color:#fff}.fcta p{color:#c3cfe4}
+.contact{background:var(--soft);color:var(--ink)}
+.contact .lead{color:var(--mute)}
+.citem{background:var(--card);border:1px solid var(--line)}
+.citem small{color:var(--mute)}
+.cta{background:var(--navy);color:#fff;border-top:4px solid var(--gold)}
+.map{border:1px solid var(--line)}
+footer{background:var(--navy);color:#a9b6cc}
+#process{background:var(--soft)}
+.certs{background:var(--bg)}
+.cert{box-shadow:0 10px 30px -18px #0a1f4433}
 </style>
 </head>
 <body>
@@ -225,12 +258,12 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 <section class="hero">
   <svg class="art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <defs>
-      <radialGradient id="glow" cx="72%" cy="40%" r="55%"><stop offset="0" stop-color="#1d5fd1" stop-opacity=".75"/><stop offset=".55" stop-color="#0c2a63" stop-opacity=".55"/><stop offset="1" stop-color="#06142e" stop-opacity="0"/></radialGradient>
-      <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset=".35" stop-color="#06142e" stop-opacity="0"/><stop offset="1" stop-color="#06142e" stop-opacity=".95"/></linearGradient>
-      <linearGradient id="side" x1="0" x2="1"><stop offset="0" stop-color="#06142e" stop-opacity=".9"/><stop offset=".55" stop-color="#06142e" stop-opacity="0"/></linearGradient>
-      <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#5aa0ff" stroke-opacity=".07"/></pattern>
+      <radialGradient id="glow" cx="72%" cy="40%" r="55%"><stop offset="0" stop-color="#cfe0fb" stop-opacity=".9"/><stop offset=".55" stop-color="#e3edfb" stop-opacity=".6"/><stop offset="1" stop-color="#f5f8fd" stop-opacity="0"/></radialGradient>
+      <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset=".55" stop-color="#f5f8fd" stop-opacity="0"/><stop offset="1" stop-color="#f5f8fd" stop-opacity=".9"/></linearGradient>
+      <linearGradient id="side" x1="0" x2="1"><stop offset="0" stop-color="#f5f8fd" stop-opacity=".95"/><stop offset=".5" stop-color="#f5f8fd" stop-opacity="0"/></linearGradient>
+      <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#0a1f44" stroke-opacity=".05"/></pattern>
     </defs>
-    <rect width="1440" height="720" fill="#06142e"/>
+    <rect width="1440" height="720" fill="#f5f8fd"/>
     <rect width="1440" height="720" fill="url(#grid)"/>
     <rect width="1440" height="720" fill="url(#glow)"/>
     <!-- DNA helix -->
