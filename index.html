@@ -198,6 +198,13 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 .fcta{background:linear-gradient(160deg,var(--blue),#123c8c);border:0;text-decoration:none;justify-content:center;gap:14px}
 .fcta h3{margin:0}.fcta p{color:#dbe6fa}.fcta .btn{align-self:flex-start;margin-top:10px}
 @media(max-width:62.5em){.fcta{grid-column:auto}}
+.cbtns{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cb{display:flex;flex-direction:column;gap:8px;min-width:0}
+.cb .btn{justify-content:center;width:100%;padding:0 14px}
+.cb small{text-align:center;color:#dbe6fa;font-size:.85rem;overflow-wrap:anywhere}
+.cb small b{color:#FEE500;margin-left:4px}
+.cmap{margin-top:14px}.cmap .btn{width:100%;justify-content:center}
+@media(max-width:32em){.cbtns{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -435,13 +442,12 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
       <div class="cta">
         <h3>감정 상담 신청</h3>
         <p>전화나 이메일로 사건 개요를 알려 주시면 담당자가 감정 가능 여부와 방법, 일정을 상담해 드립니다. 결과나 일정은 사건과 증거물 상태에 따라 달라질 수 있습니다.</p>
-        <div class="btns">
-          <a class="btn pri" href="mailto:kfs@koreaforensicservice.kr?subject=%5B%EA%B0%90%EC%A0%95%EC%83%81%EB%8B%B4%5D">이메일로 상담 신청</a>
+        <div class="cbtns">
+          <div class="cb"><a class="btn pri" href="mailto:kfs@koreaforensicservice.kr?subject=%5B%EA%B0%90%EC%A0%95%EC%83%81%EB%8B%B4%5D">이메일로 상담 신청</a><small>kfs@koreaforensicservice.kr</small></div>
           <!-- 카카오톡 채널 주소(https://pf.kakao.com/_xxxx/chat) 받으면 href 교체 -->
-          <a class="btn kakao" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 상담</a>
-          <a class="btn sec" href="https://map.naver.com/p/search/%ED%9A%A8%EB%A0%B9%EB%A1%9C53%EA%B8%B8%2067">네이버 지도 열기</a>
+          <div class="cb"><a class="btn kakao" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 상담</a><small>카카오톡 ID <b>kfs2020</b></small></div>
         </div>
-        <p class="kid">카카오톡 ID <b>kfs2020</b></p>
+        <div class="cmap"><a class="btn sec" href="https://map.naver.com/p/search/%ED%9A%A8%EB%A0%B9%EB%A1%9C53%EA%B8%B8%2067">네이버 지도 열기</a></div>
         <div class="social">
           <a href="https://blog.naver.com/koreaforensicservice">네이버 블로그</a>
           <a href="https://www.instagram.com/koreaforensicservice/">인스타그램</a>
