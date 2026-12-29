@@ -203,6 +203,7 @@ details ul{margin:8px 0 0;padding-left:1.1em;font-size:.9rem;color:#c3cfe4;line-
 .cb .btn{justify-content:center;width:100%;padding:0 14px}
 .cb small{text-align:center;color:#dbe6fa;font-size:.85rem;overflow-wrap:anywhere}
 .cb small b{color:#FEE500;margin-left:4px}
+.chtalk{grid-column:1/-1}.chtalk[hidden]{display:none}.chtalk .btn{background:none;font-family:inherit;cursor:pointer}.chtalk .btn:hover{background:#ffffff14}
 .cmap{margin-top:14px}.cmap .btn{width:100%;justify-content:center}
 @media(max-width:32em){.cbtns{grid-template-columns:1fr}}
 
@@ -488,6 +489,7 @@ footer{background:var(--navy);color:#a9b6cc}
           <div class="cb"><a class="btn pri" href="mailto:kfs@koreaforensicservice.kr?subject=%5B%EA%B0%90%EC%A0%95%EC%83%81%EB%8B%B4%5D">이메일로 상담 신청</a><small>kfs@koreaforensicservice.kr</small></div>
           <!-- 카카오톡 채널 주소(https://pf.kakao.com/_xxxx/chat) 받으면 href 교체 -->
           <div class="cb"><a class="btn kakao" href="#contact"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.9 5.3 4.7 6.7l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>카카오톡 상담</a><small>카카오톡 ID <b>kfs2020</b></small></div>
+          <div class="cb chtalk" id="chtalk" hidden><button type="button" class="btn sec" id="chtalk-open">상담 문의하기</button></div>
         </div>
         <div class="cmap"><a class="btn sec" href="https://map.naver.com/p/search/%ED%9A%A8%EB%A0%B9%EB%A1%9C53%EA%B8%B8%2067">네이버 지도 열기</a></div>
         <div class="social">
@@ -514,6 +516,19 @@ const m=document.getElementById('menu'),n=document.getElementById('nav');
 m.addEventListener('click',()=>{const o=n.classList.toggle('open');m.setAttribute('aria-expanded',o)});
 n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');m.setAttribute('aria-expanded',false)}});
 }
+</script>
+
+<!-- 채널톡: 관리자 화면에서 복사한 플러그인 키를 PLUGIN_KEY 따옴표 안에 넣으면 켜집니다. 비어 있으면 버튼도 스크립트도 나타나지 않습니다. -->
+<script>
+(function(){
+  var PLUGIN_KEY='';
+  if(!PLUGIN_KEY)return;
+  /* 채널톡 공식 설치 스크립트 */
+  (function(){var w=window;if(w.ChannelIO){return w.console.error("ChannelIO script included twice.");}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x.parentNode){x.parentNode.insertBefore(s,x);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
+  ChannelIO('boot',{pluginKey:PLUGIN_KEY,language:'ko'});
+  document.getElementById('chtalk').hidden=false;
+  document.getElementById('chtalk-open').addEventListener('click',function(){ChannelIO('showMessenger');});
+})();
 </script>
 </body>
 </html>
