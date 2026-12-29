@@ -518,10 +518,10 @@ n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('ope
 }
 </script>
 
-<!-- 채널톡: 관리자 화면에서 복사한 플러그인 키를 PLUGIN_KEY 따옴표 안에 넣으면 켜집니다. 비어 있으면 버튼도 스크립트도 나타나지 않습니다. -->
+<!-- 채널톡 상담: PLUGIN_KEY는 채널톡 관리자 화면의 플러그인 키(공개 값)입니다. -->
 <script>
 (function(){
-  var PLUGIN_KEY='';
+  var PLUGIN_KEY='45959613-cd44-44fc-9aa7-49ac7fcd6f15';
   if(!PLUGIN_KEY)return;
   /* 채널톡 공식 설치 스크립트 */
   (function(){var w=window;if(w.ChannelIO){return w.console.error("ChannelIO script included twice.");}var ch=function(){ch.c(arguments);};ch.q=[];ch.c=function(args){ch.q.push(args);};w.ChannelIO=ch;function l(){if(w.ChannelIOInitialized){return;}w.ChannelIOInitialized=true;var s=document.createElement("script");s.type="text/javascript";s.async=true;s.src="https://cdn.channel.io/plugin/ch-plugin-web.js";var x=document.getElementsByTagName("script")[0];if(x.parentNode){x.parentNode.insertBefore(s,x);}}if(document.readyState==="complete"){l();}else{w.addEventListener("DOMContentLoaded",l);w.addEventListener("load",l);}})();
